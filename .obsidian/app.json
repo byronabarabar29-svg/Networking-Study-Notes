@@ -1,0 +1,9 @@
+{
+  "alwaysUpdateLinks": true,
+  "promptDelete": false,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "Media",
+  "newFileFolderPath": "CCST",
+  "openBehavior": "file:CCST/NETWORKING BASICS.md",
+  "defaultViewMode": "preview"
+}
