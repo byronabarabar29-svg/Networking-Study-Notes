@@ -22,3 +22,5 @@ ARP uses a three step process to discover and store the [[MAC]] address of a hos
 When the sending host has the [[MAC]] address of the destination host in its ARP table, it can send frames directly to the destination without doing an ARP request. Because ==ARP messages rely on [[Broadcast]] frames to deliver the requests, all hosts in the local [[IPV4]] network must be in the same [[Broadcast]] domain==.
 
 ARP maps **destination [[IPV4]] address** ([[IP]]) to its corresponding **destination [[MAC]] address** (physical hardware address)
+
+![[Pasted image 20261207172914.png]]
